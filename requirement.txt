@@ -1,0 +1,6 @@
+requests
+python-slugify
+python-dotenv
+openai
+fastapi
+uvicorn[standard]

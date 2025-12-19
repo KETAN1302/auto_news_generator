@@ -1,0 +1,7 @@
+venv/
+env/
+.env
+posted.db
+__pycache__/
+*.pyc
+/.vscode/
